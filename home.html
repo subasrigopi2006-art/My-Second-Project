@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOME PAGE</title>
+    <style>
+        body{
+            background-color: #f2f2f2;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        .card{
+            background-color: white;
+            width: 250px;
+            padding: 20px;
+            margin: 20px auto;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+        }
+
+        img{
+            width: 200px;
+        }
+
+        #Fashion{
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            color: rgb(58, 1, 1);
+        }
+
+        button{
+            background-color: blue;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        button:hover{
+            background-color: darkblue;
+        }
+
+        .card:hover{
+            transform: scale(1.05);
+            transition: 0.3s;
+        }
+
+        #Shoes{
+           margin-top: 15px;
+           font-size: 14px;
+        }
+
+        #Watch{
+          margin-top: 15px;
+          font-size: 14px;
+        }
+
+        #Dress{
+          margin-top: 15px;
+          font-size: 14px;
+        }
+        
+        .top-right{
+            position: absolute;
+            top: 10px;
+            right: 20px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="top-right">
+        <a href="/index.html">Home page</a>
+    </div>
+
+
+    <h1 id="Fashion">Pocket Fashion</h1>
+
+    <div class="card">
+
+        <img src="https://th.bing.com/th/id/OIP.RYDGIDjwaBZwS29J8_B_GgHaHa?w=268&h=201&c=7&r=0&o=7&pid=1.7&rm=3" alt="">
+
+        <h2>Stylish Shoes</h2>
+
+        <p>Price : ₹999</p>
+
+        <button onclick="showMessage()">
+            Buy Now
+        </button><br>
+
+       <div id="Shoes">
+         <a href="about.html">About Product</a>
+       </div>
+
+    </div>
+
+    <div class="card">
+
+        <img src="https://th.bing.com/th/id/OIP.mmfYrCHJTxXJZ7xsmY9RAwHaEK?w=304&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="">
+
+        <h2>Smart Watch</h2>
+
+        <p>Price : ₹1999</p>
+
+        <button onclick="showMessage()">
+            Buy Now
+        </button><br>
+
+        <div id="Watch">
+            <a href="aboutwatch.html">About Product</a>
+        </div>
+
+    </div>
+
+      <div class="card">
+
+        <img src="https://th.bing.com/th/id/OIP.AisyhQ3sV62ZB6L3487IWgHaE7?w=266&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="">
+
+        <h2>Saree</h2>
+
+        <p>Price : ₹2800</p>
+
+        <button onclick="showMessage()">
+            Buy Now
+        </button><br>
+
+        <div id="Dress">
+            <a href="aboutdress.html">About Product</a>
+        </div>
+
+    </div>
+
+</body>
+<script>
+
+    function showMessage() {
+        alert("Product Added Successfully");
+
+        window.location.href = "welcome.html";
+    }
+
+</script>
+</html> 
